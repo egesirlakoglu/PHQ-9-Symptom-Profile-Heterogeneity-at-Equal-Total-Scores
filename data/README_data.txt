@@ -1,0 +1,2 @@
+This folder contains PHQ9_raw_and_numeric.sav, which is based on the PHQ-9 Student Depression Dataset (Mendeley Data, DOI: 10.17632/kkzjk253cy.6, CC BY 4.0).
+Please cite the Mendeley dataset when using this file.
